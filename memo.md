@@ -30,3 +30,5 @@
 
 #### ResourceAccess
 - http://openid-foundation-japan.github.io/rfc6749.ja.html#resource-errors
+
+### IDトークン検証
