@@ -4,6 +4,7 @@
 ### promptパラメタ
 
 ### Errorレスポンス
+http://openid-foundation-japan.github.io/rfc6749.ja.html#token-errors
 
 #### AuthCode
 https://openid-foundation-japan.github.io/openid-connect-core-1_0.ja.html#AuthError
