@@ -1,3 +1,17 @@
 # 課題メモ
 
+## 実装
 ### promptパラメタ
+
+### Errorレスポンス
+
+#### AuthCode
+https://openid-foundation-japan.github.io/openid-connect-core-1_0.ja.html#AuthError
+https://openid-foundation-japan.github.io/openid-connect-core-1_0.ja.html#TokenErrorResponse
+
+#### Implicit
+https://openid-foundation-japan.github.io/openid-connect-core-1_0.ja.html#ImplicitAuthError
+
+#### Hybrid
+https://openid-foundation-japan.github.io/openid-connect-core-1_0.ja.html#HybridAuthError
+https://openid-foundation-japan.github.io/openid-connect-core-1_0.ja.html#HybridTokenErrorResponse
