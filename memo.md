@@ -7,7 +7,9 @@
 #### 必須パラメタ
 - scope(openid
 - redirect_uri
-- nonce(id_tokenを取得する際
+- nonce
+  - id_tokenを取得する際
+  - Implicit Flow、Hybrid Flowの場合
 
 #### promptパラメタ
 
