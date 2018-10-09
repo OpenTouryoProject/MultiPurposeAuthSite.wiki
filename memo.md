@@ -1,9 +1,17 @@
 # 課題メモ
 
 ## 実装
-### promptパラメタ
 
-### errorレスポンス
+### パラメタ
+
+#### 必須パラメタ
+- scope(openid
+- redirect_uri
+- nonce(id_tokenを取得する際
+
+#### promptパラメタ
+
+### Errorレスポンス
 - http://openid-foundation-japan.github.io/rfc6749.ja.html#token-errors
 - http://openid-foundation-japan.github.io/rfc6749.ja.html#new-errors
 
