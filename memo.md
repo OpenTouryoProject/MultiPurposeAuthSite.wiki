@@ -3,7 +3,7 @@
 ## 実装
 ### promptパラメタ
 
-### Errorレスポンス
+### errorレスポンス
 http://openid-foundation-japan.github.io/rfc6749.ja.html#token-errors
 http://openid-foundation-japan.github.io/rfc6749.ja.html#new-errors
 
